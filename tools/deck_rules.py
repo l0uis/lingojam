@@ -293,5 +293,6 @@ def retag(language_code: str, lemma: str, gloss: str, slugs: list[str]) -> list[
     if LEGACY_WORK_MONEY in slugs and not (matched & {"work", "money"}):
         matched.add(LEGACY_WORK_MONEY_FALLBACK)
 
-    result = kept | matched
+    # A curated drop is final: it also beats the `work` fallback above.
+    result = (kept | matched) - DECK_DROPS.get(language_code, {}).get(lemma, set())
     return [COMMON] + sorted(result)

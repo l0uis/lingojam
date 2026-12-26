@@ -89,7 +89,12 @@ enum SeedDataLoader {
     /// Bumped whenever the bundled seeds' deck taxonomy changes. On launch,
     /// installs with a lower stored version run `migrateDeckTaxonomy` to
     /// remap word tags and refresh the Deck records without wiping progress.
-    static let currentDeckTaxonomyVersion = 4
+    ///
+    /// v5 (2026-12-26): no slug changes; words were moved *out* of the
+    /// animals, family, food-and-drink, home, weather-and-nature and money
+    /// decks (tools/deck_drops_*.txt). `DeckSyncMigrator` only merges, so
+    /// removals need this replace-from-seed pass to reach upgraded installs.
+    static let currentDeckTaxonomyVersion = 5
 
     /// Old slugs that need to be renamed in existing word data when migrating
     /// from an earlier deck taxonomy. Keep entries here forever (or until you

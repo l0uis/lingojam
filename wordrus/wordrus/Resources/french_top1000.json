@@ -155,8 +155,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -464,8 +463,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -970,8 +968,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -990,8 +987,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -1089,8 +1085,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "home"
+        "health"
       ],
       "cefrLevel": "A1"
     },
@@ -1617,8 +1612,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -1817,8 +1811,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -1837,8 +1830,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -1877,8 +1869,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -1898,8 +1889,7 @@
       },
       "decks": [
         "common",
-        "building-blocks",
-        "family"
+        "building-blocks"
       ],
       "cefrLevel": "A1"
     },
@@ -2187,7 +2177,6 @@
       },
       "decks": [
         "common",
-        "home",
         "traveling"
       ],
       "cefrLevel": "A1"
@@ -2346,7 +2335,6 @@
       },
       "decks": [
         "common",
-        "home",
         "work"
       ],
       "cefrLevel": "A1"
@@ -2425,7 +2413,6 @@
       },
       "decks": [
         "common",
-        "family",
         "health"
       ],
       "cefrLevel": "A1"
@@ -2641,8 +2628,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -2854,7 +2840,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "A1"
@@ -4752,10 +4737,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals",
-        "family",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -5140,7 +5122,6 @@
       },
       "decks": [
         "common",
-        "family",
         "health"
       ],
       "cefrLevel": "A2"
@@ -5994,7 +5975,6 @@
       },
       "decks": [
         "common",
-        "home",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -6235,7 +6215,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "A2"
@@ -6657,8 +6636,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "family"
+        "animals"
       ],
       "cefrLevel": "A1"
     },
@@ -6678,8 +6656,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "home"
+        "animals"
       ],
       "cefrLevel": "A1"
     },
@@ -7510,8 +7487,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -7625,8 +7601,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -9395,8 +9370,7 @@
       },
       "decks": [
         "common",
-        "building-blocks",
-        "home"
+        "building-blocks"
       ],
       "cefrLevel": "A1"
     },
@@ -9475,7 +9449,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "work"
       ],
       "cefrLevel": "A2"
@@ -11342,8 +11315,7 @@
       },
       "decks": [
         "common",
-        "home",
-        "money"
+        "home"
       ],
       "cefrLevel": "A2"
     },
@@ -11497,8 +11469,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -12182,8 +12153,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -12745,7 +12715,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "A2"
@@ -12765,8 +12734,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -12962,8 +12930,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -13351,8 +13318,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -13816,8 +13782,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -14170,7 +14135,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "out-and-about"
       ],
       "cefrLevel": "A2"
@@ -14267,8 +14231,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -14503,8 +14466,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -14563,7 +14525,6 @@
       },
       "decks": [
         "common",
-        "family",
         "work"
       ],
       "cefrLevel": "B1"
@@ -14701,8 +14662,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -15009,8 +14969,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -15049,8 +15008,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -15456,8 +15414,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -15920,8 +15877,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -16038,7 +15994,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "home"
       ],
       "cefrLevel": "A2"
@@ -16234,8 +16189,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -17405,8 +17359,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -17657,8 +17610,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -17813,8 +17765,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -17910,8 +17861,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -18066,7 +18016,6 @@
       },
       "decks": [
         "common",
-        "family",
         "work"
       ],
       "cefrLevel": "A2"
@@ -18670,8 +18619,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -18980,8 +18928,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -19000,8 +18947,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -19214,8 +19160,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -19389,8 +19334,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -19801,7 +19745,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -19979,8 +19922,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -20213,8 +20155,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -20234,8 +20175,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "home"
+        "health"
       ],
       "cefrLevel": "A2"
     },
@@ -20331,8 +20271,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -21787,8 +21726,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -22298,7 +22236,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -22418,8 +22355,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -22516,8 +22452,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -22595,8 +22530,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -22771,8 +22705,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -23430,8 +23363,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -24233,7 +24165,6 @@
       },
       "decks": [
         "common",
-        "money",
         "studying"
       ],
       "cefrLevel": "A2"
@@ -24389,8 +24320,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "money"
+        "health"
       ],
       "cefrLevel": "B1"
     },
@@ -24448,8 +24378,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -24877,8 +24806,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -25014,8 +24942,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -25212,8 +25139,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -25387,8 +25313,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -25603,8 +25528,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -25785,8 +25709,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "home"
+        "health"
       ],
       "cefrLevel": "A2"
     },
@@ -25923,7 +25846,6 @@
       },
       "decks": [
         "common",
-        "family",
         "health"
       ],
       "cefrLevel": "A2"
@@ -27165,8 +27087,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -27263,7 +27184,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "A2"
@@ -27815,8 +27735,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -27933,8 +27852,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -28071,8 +27989,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -28111,7 +28028,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "B1"
@@ -28132,7 +28048,6 @@
       },
       "decks": [
         "common",
-        "weather-and-nature",
         "work"
       ],
       "cefrLevel": "A2"
@@ -28391,7 +28306,6 @@
       },
       "decks": [
         "common",
-        "money",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -28528,7 +28442,6 @@
       },
       "decks": [
         "common",
-        "weather-and-nature",
         "work"
       ],
       "cefrLevel": "A2"
@@ -28935,8 +28848,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -29328,7 +29240,6 @@
       "decks": [
         "common",
         "food-and-drink",
-        "home",
         "weather-and-nature"
       ],
       "cefrLevel": "A2"
@@ -29753,8 +29664,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "weather-and-nature"
+        "health"
       ],
       "cefrLevel": "A2"
     },
@@ -29850,7 +29760,6 @@
       },
       "decks": [
         "common",
-        "family",
         "shopping"
       ],
       "cefrLevel": "B1"
@@ -30201,7 +30110,6 @@
       },
       "decks": [
         "common",
-        "family",
         "home"
       ],
       "cefrLevel": "B1"
@@ -30930,7 +30838,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "out-and-about"
       ],
       "cefrLevel": "A2"
@@ -31675,7 +31582,6 @@
       },
       "decks": [
         "common",
-        "family",
         "phone-and-internet"
       ],
       "cefrLevel": "B1"
@@ -31695,8 +31601,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -31912,8 +31817,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -32088,8 +31992,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -32147,8 +32050,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -32167,8 +32069,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -32384,8 +32285,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -32442,8 +32342,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -33088,8 +32987,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -34012,8 +33910,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -34325,7 +34222,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "B1"
@@ -34851,7 +34747,6 @@
       },
       "decks": [
         "common",
-        "family",
         "studying"
       ],
       "cefrLevel": "A2"
@@ -35009,7 +34904,6 @@
       },
       "decks": [
         "common",
-        "weather-and-nature",
         "work"
       ],
       "cefrLevel": "B1"
@@ -35071,7 +34965,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "B1"
@@ -35309,8 +35202,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -35409,8 +35301,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -35896,8 +35787,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -36111,8 +36001,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -36735,8 +36624,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "food-and-drink"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -36833,8 +36721,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -37011,8 +36898,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "food-and-drink"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -37266,8 +37152,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -37306,8 +37191,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "weather-and-nature"
+        "health"
       ],
       "cefrLevel": "A2"
     },
@@ -37910,8 +37794,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -38107,8 +37990,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -38854,7 +38736,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "home"
       ],
       "cefrLevel": "A2"
@@ -38952,8 +38833,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -39170,8 +39050,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -39853,8 +39732,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -40283,8 +40161,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -40322,8 +40199,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -40383,7 +40259,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "traveling"
       ],
       "cefrLevel": "A2"
@@ -41206,7 +41081,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "A1"
@@ -41324,9 +41198,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -41836,8 +41708,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -42090,8 +41961,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -43284,8 +43154,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -43324,8 +43193,7 @@
       },
       "decks": [
         "common",
-        "feelings",
-        "weather-and-nature"
+        "feelings"
       ],
       "cefrLevel": "B1"
     },
@@ -43613,8 +43481,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -43736,7 +43603,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "B1"
@@ -43893,8 +43759,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -43972,8 +43837,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -44697,8 +44561,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -44717,8 +44580,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -45187,7 +45049,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "traveling"
       ],
       "cefrLevel": "A1"
@@ -45366,8 +45227,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -46127,8 +45987,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -47707,7 +47566,6 @@
       },
       "decks": [
         "common",
-        "animals",
         "health"
       ],
       "cefrLevel": "B1"
@@ -48022,7 +47880,6 @@
       },
       "decks": [
         "common",
-        "home",
         "traveling"
       ],
       "cefrLevel": "A2"
@@ -48568,7 +48425,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "A2"
@@ -48627,8 +48483,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -48962,8 +48817,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -49079,8 +48933,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -49139,7 +48992,6 @@
       },
       "decks": [
         "common",
-        "money",
         "traveling"
       ],
       "cefrLevel": "A1"
@@ -50080,8 +49932,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -50257,8 +50108,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -51267,9 +51117,7 @@
         }
       },
       "decks": [
-        "common",
-        "home",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -51543,8 +51391,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -51604,7 +51451,6 @@
       },
       "decks": [
         "common",
-        "family",
         "phone-and-internet"
       ],
       "cefrLevel": "A1"
@@ -52428,7 +52274,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -52760,7 +52605,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -53170,8 +53014,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -53427,8 +53270,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -53860,8 +53702,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -54291,8 +54132,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -54447,9 +54287,7 @@
         }
       },
       "decks": [
-        "common",
-        "family",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -54567,7 +54405,6 @@
       },
       "decks": [
         "common",
-        "weather-and-nature",
         "work"
       ],
       "cefrLevel": "B1"
@@ -56034,8 +55871,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -56350,8 +56186,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -56564,8 +56399,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -56585,7 +56419,6 @@
       },
       "decks": [
         "common",
-        "weather-and-nature",
         "work"
       ],
       "cefrLevel": "B1"
@@ -56682,8 +56515,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -56723,8 +56555,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "money"
+        "food-and-drink"
       ],
       "cefrLevel": "A2"
     },
@@ -56743,8 +56574,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -58498,8 +58328,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -58812,8 +58641,7 @@
       },
       "decks": [
         "common",
-        "feelings",
-        "money"
+        "feelings"
       ],
       "cefrLevel": "B2"
     },
@@ -59244,7 +59072,6 @@
       },
       "decks": [
         "common",
-        "home",
         "shopping"
       ],
       "cefrLevel": "A2"
@@ -59484,8 +59311,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "weather-and-nature"
+        "health"
       ],
       "cefrLevel": "B1"
     },
@@ -59622,8 +59448,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -59840,8 +59665,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -59899,8 +59723,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -60795,8 +60618,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -61991,8 +61813,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -62229,8 +62050,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -62346,8 +62166,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -63291,8 +63110,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -63640,8 +63458,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -64010,8 +63827,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -64209,8 +64025,7 @@
       },
       "decks": [
         "common",
-        "out-and-about",
-        "weather-and-nature"
+        "out-and-about"
       ],
       "cefrLevel": "B1"
     },
@@ -64327,8 +64142,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -64641,8 +64455,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -64759,8 +64572,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -65698,8 +65510,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -65718,8 +65529,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -65836,8 +65646,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -66035,8 +65844,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "food-and-drink"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -66426,8 +66234,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -66621,8 +66428,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -67099,8 +66905,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "home"
+        "health"
       ],
       "cefrLevel": "A2"
     },
@@ -68160,8 +67965,7 @@
         }
       },
       "decks": [
-        "common",
-        "money"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -69687,8 +69491,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "weather-and-nature"
+        "food-and-drink"
       ],
       "cefrLevel": "A1"
     },
@@ -70156,8 +69959,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "food-and-drink"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -70215,8 +70017,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -71568,8 +71369,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -71705,8 +71505,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -72140,8 +71939,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -72179,8 +71977,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -72297,8 +72094,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -72434,7 +72230,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "traveling"
       ],
       "cefrLevel": "A2"
@@ -72925,8 +72720,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -73336,9 +73130,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -73496,8 +73288,7 @@
       },
       "decks": [
         "common",
-        "health",
-        "money"
+        "health"
       ],
       "cefrLevel": "B1"
     },
@@ -73752,7 +73543,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "shopping"
       ],
       "cefrLevel": "A1"
@@ -74043,8 +73833,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -74709,8 +74498,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -75063,8 +74851,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "weather-and-nature"
+        "food-and-drink"
       ],
       "cefrLevel": "B1"
     },
@@ -75358,8 +75145,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -76411,8 +76197,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -77239,7 +77024,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "A2"
@@ -77647,8 +77431,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -78372,8 +78155,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -78392,8 +78174,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -78531,8 +78312,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -78589,9 +78369,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -79452,8 +79230,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -79610,8 +79387,7 @@
       },
       "decks": [
         "common",
-        "home",
-        "weather-and-nature"
+        "home"
       ],
       "cefrLevel": "B1"
     },
@@ -79651,7 +79427,6 @@
       },
       "decks": [
         "common",
-        "family",
         "studying"
       ],
       "cefrLevel": "A2"
@@ -80004,8 +79779,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "money"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -81988,7 +81762,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "health"
       ],
       "cefrLevel": "B2"
@@ -82207,8 +81980,7 @@
       "decks": [
         "common",
         "out-and-about",
-        "shopping",
-        "weather-and-nature"
+        "shopping"
       ],
       "cefrLevel": "A2"
     },
@@ -82345,8 +82117,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -83725,8 +83496,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "home"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -83882,8 +83652,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -84058,8 +83827,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -84330,7 +84098,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "health"
       ],
       "cefrLevel": "A2"
@@ -84468,8 +84235,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -85877,8 +85643,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -85937,9 +85702,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -85999,7 +85762,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "out-and-about",
         "traveling"
       ],
@@ -86138,8 +85900,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "money"
+        "food-and-drink"
       ],
       "cefrLevel": "A2"
     },
@@ -86825,8 +86586,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -87080,8 +86840,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -87237,8 +86996,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -87315,8 +87073,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -87451,8 +87208,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -88510,8 +88266,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -88780,8 +88535,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -89321,7 +89075,6 @@
       },
       "decks": [
         "common",
-        "family",
         "health"
       ],
       "cefrLevel": "B2"
@@ -89674,8 +89427,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -90171,8 +89923,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -90503,8 +90254,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -91132,8 +90882,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "money"
+        "food-and-drink"
       ],
       "cefrLevel": "A1"
     },
@@ -91424,8 +91173,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -91506,7 +91254,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "health"
       ],
       "cefrLevel": "B2"
@@ -92546,8 +92293,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -93685,7 +93431,6 @@
       },
       "decks": [
         "common",
-        "family",
         "health"
       ],
       "cefrLevel": "A2"
@@ -93782,8 +93527,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -93897,8 +93641,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -94055,8 +93798,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -94386,8 +94128,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -94464,8 +94205,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -94600,8 +94340,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -94952,8 +94691,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -95340,8 +95078,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -95398,8 +95135,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -95612,8 +95348,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -96103,7 +95838,6 @@
       },
       "decks": [
         "common",
-        "money",
         "weather-and-nature"
       ],
       "cefrLevel": "B1"
@@ -96733,9 +96467,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -96970,7 +96702,6 @@
       },
       "decks": [
         "common",
-        "home",
         "phone-and-internet"
       ],
       "cefrLevel": "B1"
@@ -97107,8 +96838,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -97127,9 +96857,7 @@
         }
       },
       "decks": [
-        "common",
-        "animals",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -97206,8 +96934,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -98208,8 +97935,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -99381,8 +99107,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A1"
     },
@@ -99771,8 +99496,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -100278,8 +100002,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -101254,8 +100977,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -101392,8 +101114,7 @@
       },
       "decks": [
         "common",
-        "animals",
-        "food-and-drink"
+        "animals"
       ],
       "cefrLevel": "A2"
     },
@@ -102489,8 +102210,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -102666,8 +102386,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -103135,7 +102854,6 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
         "traveling"
       ],
       "cefrLevel": "A2"
@@ -103608,8 +103326,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -104060,8 +103777,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -104294,8 +104010,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -104335,7 +104050,6 @@
       },
       "decks": [
         "common",
-        "family",
         "feelings"
       ],
       "cefrLevel": "B2"
@@ -104977,8 +104691,7 @@
         }
       },
       "decks": [
-        "common",
-        "food-and-drink"
+        "common"
       ],
       "cefrLevel": "A2"
     },
@@ -110831,8 +110544,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -111275,7 +110987,6 @@
       },
       "decks": [
         "common",
-        "family",
         "out-and-about"
       ],
       "cefrLevel": "A2"
@@ -111334,8 +111045,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -111411,8 +111121,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -111589,8 +111298,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -111610,7 +111318,6 @@
       },
       "decks": [
         "common",
-        "home",
         "out-and-about"
       ],
       "cefrLevel": "B1"
@@ -111630,8 +111337,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -112228,7 +111934,6 @@
       },
       "decks": [
         "common",
-        "family",
         "out-and-about"
       ],
       "cefrLevel": "A2"
@@ -112346,8 +112051,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -114648,8 +114352,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -115160,8 +114863,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -115334,8 +115036,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -115587,8 +115288,7 @@
         }
       },
       "decks": [
-        "common",
-        "home"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -115877,8 +115577,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -116070,8 +115769,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -116300,8 +115998,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B1"
     },
@@ -116920,8 +116617,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -116960,8 +116656,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -116980,8 +116675,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117000,8 +116694,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117020,8 +116713,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -117040,8 +116732,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117060,8 +116751,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117080,8 +116770,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117100,8 +116789,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117120,8 +116808,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -117140,8 +116827,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117160,8 +116846,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117220,8 +116905,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -117240,8 +116924,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117260,8 +116943,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117460,8 +117142,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117500,8 +117181,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117520,8 +117200,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -117540,8 +117219,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -117560,8 +117238,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -117680,8 +117357,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -117700,8 +117376,7 @@
         }
       },
       "decks": [
-        "common",
-        "family"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -119201,8 +118876,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "weather-and-nature"
+        "food-and-drink"
       ],
       "cefrLevel": "B2"
     },
@@ -119642,8 +119316,7 @@
       },
       "decks": [
         "common",
-        "food-and-drink",
-        "weather-and-nature"
+        "food-and-drink"
       ],
       "cefrLevel": "B2"
     },
@@ -124706,7 +124379,6 @@
       },
       "decks": [
         "common",
-        "money",
         "shopping"
       ],
       "cefrLevel": "C1"
@@ -125046,8 +124718,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "C1"
     },
@@ -125126,8 +124797,7 @@
         }
       },
       "decks": [
-        "common",
-        "weather-and-nature"
+        "common"
       ],
       "cefrLevel": "B2"
     },
@@ -126211,7 +125881,6 @@
       },
       "decks": [
         "common",
-        "money",
         "work"
       ],
       "cefrLevel": "B2"

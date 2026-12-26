@@ -1,0 +1,316 @@
+# Deck removals for the Spanish seed: words in the six reviewed
+# topic decks (animals, family, food-and-drink, home, weather-and-nature,
+# money) that a learner wouldn't expect there, or whose topic sense is a
+# minor one (2026-12-26, from the website's topic_drops.json). The words
+# stay in All Words, just not in the deck.
+# Format: `lemma: slug slug` (see deck_rules.DECK_DROPS).
+a cargo de: family
+a diario: home
+abono: weather-and-nature
+abrazar: family
+abrazo: family
+acoger: family
+acogida: family
+acompañar: family
+acostar: family home
+adentro: home
+afilado: food-and-drink
+agachar: animals
+agitar: food-and-drink
+aguja: home
+agujero: home
+aislamiento: home
+amado: family
+amiga: family
+amigo: family
+amiguito: family
+amistad: family
+apagado: home
+apañarse: home
+apoyo: family
+armonía: family
+aroma: food-and-drink
+arrugarse: home
+asiático: food-and-drink
+auténtico: food-and-drink
+añadir: food-and-drink
+baby: family
+barra: food-and-drink
+barril: food-and-drink
+barrio: animals
+basurero: home
+bata: home
+baúl: weather-and-nature
+bebe: family
+besar: family
+beso: family
+blando: home
+borde: home
+buenísimo: food-and-drink
+cabezota: animals family
+cacharro: home
+caer bien: family
+calcetín: home
+calcio: food-and-drink
+calentar: home
+canasta: food-and-drink
+cancha: weather-and-nature
+caro de narices: home
+cartón: home
+casco: animals
+caña: food-and-drink
+celebrar: family
+cera: home
+ceremonia: family
+cesta: food-and-drink
+chileno: food-and-drink
+chino: food-and-drink
+chiquito: family
+chupar: food-and-drink
+clavar: home
+clavo: home
+coca: food-and-drink weather-and-nature
+colgado: home
+colgar: home
+colocar: home
+colonia: animals
+combinación: food-and-drink
+compadre: family
+compañero: family home
+compañero de piso: family
+complementar: food-and-drink
+comportar: family
+conducto: home
+conejo: food-and-drink
+congelado: home
+congelar: home
+conocido: family
+consentir: family
+conservar: food-and-drink
+contacto: family
+contenedor: home
+contundente: food-and-drink
+convertir: home
+coreano: food-and-drink
+cortar: food-and-drink
+corteza: food-and-drink
+cosecha: food-and-drink
+coser: home
+cosquillas: family
+costilla: food-and-drink
+criatura: family
+criollo: food-and-drink
+cristal: home
+cuadra: animals
+cubrir: home
+cucaracha: home
+cuento: family
+cultivar: food-and-drink
+debajo: home
+decepcionar: family
+delegación: weather-and-nature
+derramar: home
+desechar: home
+desobedecer: family
+desperdicio: food-and-drink
+despertar: home
+desteñir: home
+detector: home
+detrás: home
+devorar: food-and-drink
+discusión: family
+divertir: family
+echar de menos: family
+ecológico: food-and-drink
+educado: family
+elaboración: food-and-drink
+embarazado: family
+encendido: home
+encima: home
+encoger: home
+enfermería: weather-and-nature
+enfriar: home
+enrollar: home weather-and-nature
+escaso: food-and-drink
+esencia: weather-and-nature
+especialidad: food-and-drink
+espuma: food-and-drink
+estable: animals
+exterior: home
+extrañar: family
+exótico: food-and-drink
+facturar: money
+fiel: family
+filo: home
+filtro: home
+forjar: family
+fuga: home
+funcional: home
+gancho: home
+gatito: home
+generador: home
+gente: family
+granjero: food-and-drink
+guapo: family
+hermandad: family
+hilo: home
+hindú: food-and-drink
+holandés: food-and-drink
+honrar: money
+hueco: home
+humo: home
+iluminar: home
+incómodo: home
+infante: family
+instalación: home
+integral: food-and-drink
+interior: home
+invitación: family
+italiano: food-and-drink
+japonés: food-and-drink
+juguete: family
+junto: family
+lado: home
+lecho: home
+madera: home
+madrugar: home
+majo: family
+maletero: weather-and-nature
+manchado: home
+manchar: home
+mando: home
+masa: food-and-drink
+mascota: family
+mediano: food-and-drink
+medir: home
+mexicano: food-and-drink
+mezcla: food-and-drink
+mezclado: food-and-drink
+miseria: money
+molde: food-and-drink
+montaje: home
+montón: home
+mozo: food-and-drink
+nana: family
+natal: family
+núcleo: family
+oler: food-and-drink
+olor: food-and-drink
+onda: weather-and-nature
+orgullo: family
+orilla: money
+panorama: weather-and-nature
+pascua: family
+pedazo: food-and-drink
+pensión: money
+pequeñito: family
+perezoso: family
+perrito: home
+persona: family
+peruano: food-and-drink
+pesca: food-and-drink
+pescador: food-and-drink
+pijama: home
+pila: home
+plantar: home
+pluma: animals
+podrido: food-and-drink
+polaco: food-and-drink
+polvo: weather-and-nature
+poquito: food-and-drink
+predecir: weather-and-nature
+preocupación: family
+preparar: food-and-drink
+presentar: family
+previsión: weather-and-nature
+procesado: food-and-drink
+proteger: family
+provecho: food-and-drink money
+provisión: food-and-drink
+proyección: weather-and-nature
+préstamo: home
+pudrir: food-and-drink
+pueblo: family
+punta: home
+quebrar: money
+quedar: family
+quemado: food-and-drink
+quemar: food-and-drink
+quitar: home
+recoger: family
+recogida: home weather-and-nature
+recomendar: food-and-drink
+reducido: home
+refrescar: food-and-drink
+renta: home
+reposar: food-and-drink
+retirado: family
+rica: food-and-drink
+rociar: weather-and-nature
+roto: home
+rutina: home
+servir: food-and-drink
+sillón: family
+silvestre: food-and-drink
+sirviente: home
+sobrar: food-and-drink
+sobras: home
+sobremesa: family
+sofisticado: food-and-drink
+soporte: home
+sostén: family
+sucursal: weather-and-nature
+suizo: food-and-drink
+superficie: home
+surgir: weather-and-nature
+sustentar: family
+sustituir: food-and-drink
+tabla: home
+tapar: food-and-drink home
+tejer: home
+telefonear: family
+temporada: weather-and-nature
+temporada alta: weather-and-nature
+temporalmente: family
+tender: home
+tener paciencia: family
+tierno: family food-and-drink
+tirado: money
+tocar: family home
+trabajador: family
+tradición: family
+trasnochar: home
+trozo: food-and-drink
+tubo: home
+turco: food-and-drink
+típico: food-and-drink
+unido: family
+valenciano: food-and-drink
+vapor: home
+variado: food-and-drink
+variedad: food-and-drink
+vasco: food-and-drink
+vecindario: animals
+vecino: animals family
+vegetal: food-and-drink
+velar: family
+verter: food-and-drink
+vestir: family
+vidrio: home
+vigencia: money
+voltear: food-and-drink
+volumen: home
+vínculo: family
+íntimo: family
+
+# Keep these off as shipped. Dropping a tag above lets deck_rules.retag
+# bring back a tag the old taxonomy pass had removed: `traveling` gives
+# way only to a nature/animals match, and a word that loses `money` falls
+# back to `work`. These decks weren't reviewed, so they stay as they were.
+abono: traveling
+baúl: traveling
+casco: traveling
+cuadra: traveling
+maletero: traveling
+temporada: traveling
+temporada alta: traveling
